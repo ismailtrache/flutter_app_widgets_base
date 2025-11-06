@@ -44,6 +44,16 @@ class MainApp extends StatelessWidget {
                   Text('superposé!',style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
                 ],
               ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  Icon(Icons.home, color: Colors.blueGrey, size: 40),
+                  Icon(Icons.star, color: Colors.blueGrey, size: 40),
+                  Icon(Icons.settings, color: Colors.blueGrey, size: 40),
+                  Icon(Icons.share, color: Colors.blueGrey, size: 40),
+                ],
+              ),
             ],
           ),
         ),
