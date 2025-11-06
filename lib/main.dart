@@ -17,7 +17,7 @@ class MainApp extends StatelessWidget {
               const Text('Hello World!'),
               const Text('Bonjour Ismail!'),
               Container(
-                margin: const EdgeInsets.all(40),
+                margin: const EdgeInsets.all(80),
                 padding: const EdgeInsets.all(40),
                 decoration: BoxDecoration(
                   color: Colors.blueGrey,
