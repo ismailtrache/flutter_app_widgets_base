@@ -64,7 +64,7 @@ class MainApp extends StatelessWidget {
                   Text('Titre principal', style: TextStyle(fontSize: 40)),
                   SizedBox(height: 30),
                   Text('Sous-titre ou description'),
-                  Icon(Icons.thumb_up, color: Colors.blueGrey, size: 40),
+                  Icon(Icons.thumb_up, color: Colors.blueGrey, size: 45),
                 ],
               ),
             ],
