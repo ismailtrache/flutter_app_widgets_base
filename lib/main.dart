@@ -36,6 +36,14 @@ class MainApp extends StatelessWidget {
                   ],
                 ),
               ),
+              Stack(
+                alignment: Alignment.center,
+                children: [
+                  Container(width: 200,height: 200,color: Colors.blueGrey,),
+                  Icon (Icons.star,size: 100,color: Colors.white,),
+                  Text('superposé!',style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
+                ],
+              ),
             ],
           ),
         ),
